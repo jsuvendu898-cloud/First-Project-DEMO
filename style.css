@@ -17,10 +17,11 @@ body {
 }
 
 #boxContainer {
-    height: 70vh;
+    height: 60vh;
     width: 70vh;
     display: flex;
     justify-content: center;
+    align-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 1.5vmin;
@@ -32,8 +33,8 @@ body {
 
 
 .box {
-    height: 20vmin;
-    width: 20vmin;
+    height: 21vmin;
+    width: 21vmin;
     /* border-radius: 2px solid black; */
     border-radius: 2.5rem;
     border: 1px solid red;
@@ -114,4 +115,24 @@ body {
         transform: scale(1);
         opacity: 1;
     }
+}
+
+@media (max-width: 600px) {
+
+    #boxContainer {
+        width: 95vw;
+        height: 55vh;
+        gap: 1vmin;
+    }
+    .msgContainer
+{
+    height:15vmin ;
+}
+
+    .box {
+        width: 28vw;
+        height: 28vw;
+        font-size: 10vw;
+    }
+
 }

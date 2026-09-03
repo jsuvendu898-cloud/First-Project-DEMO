@@ -33,6 +33,7 @@ btn.forEach((btn1) => {
         }
         else {
             btn1.innerText = "X";
+            btn1.style.color = "blue";
             turn0 = true;
         }
         btn1.disabled = true;
