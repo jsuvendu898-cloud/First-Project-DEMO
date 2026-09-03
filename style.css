@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #548687;
+    text-align: center;
+}
+
+
+#mainContainer {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#boxContainer {
+    height: 70vh;
+    width: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5vmin;
+    
+}
+.para{
+    font-weight: bold;
+}
+
+
+.box {
+    height: 20vmin;
+    width: 20vmin;
+    /* border-radius: 2px solid black; */
+    border-radius: 2.5rem;
+    border: 1px solid red;
+    color: rgb(55, 174, 182);
+    background-color: azure;
+    font-size: 4rem;
+    /* transform: rotate(5deg); */
+
+}
+
+.box:hover:not(:disabled){
+    background-color: lightblue;
+    transform: scale(1.08);
+    cursor: pointer;
+}
+
+#reset {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-radius: 2em;
+    font-size: 1.5rem;
+    border: none;
+}
+
+
+#reset:hover {
+
+    cursor: pointer;
+    background-color: rgb(214, 28, 56);
+    color: rgb(0, 0, 0);
+}
+
+#new_btn{
+     margin-top: 2rem;
+    padding: 1rem;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-radius: 2em;
+    font-size: 1.5rem;
+    border: none;
+}
+
+#new_btn:hover {
+
+    cursor: pointer;
+    background-color: rgb(28, 214, 31);
+    color: rgb(0, 0, 0);
+}
+
+.hide{
+    display: none;
+}
+
+.msgContainer
+{
+    height:30vmin ;
+}
+
+.msg{
+    font-size: 7vmin;
+    color: aliceblue;
+    font-weight: bold;
+}
+
+.box {
+    animation: appear 2s ease;
+}
+
+@keyframes appear {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
